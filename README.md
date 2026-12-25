@@ -1,9 +1,10 @@
 # Barber `jin_mitty`
 
-Mens' hair director in Seoul by day. Building reliable AI agent infrastructure & debugging AMD Hackintosh kernels by night.
+Men’s hair director in Seoul by day. Building reliable AI agent infrastructure & debugging AMD Hackintosh kernels by night.
 
-No extra messenger app. No bloated web dashboard.  
-One small VM as the brain, with thin hands attached to the devices and apps you already use.
+### [Why does a 500 ms timeout convert to 116 ms on Ryzen?](https://github.com/kwj8677/opencore-amd-timer-fix)
+
+A 2022 audio workaround led me to a 4.295× difference in OpenCore’s timer math. Trace it through Apple’s XNU source and reproduce the calculation in 30 seconds with Python. One Tahoe machine booted with the candidate patch. I’m looking for independent results from other Ryzen systems.
 
 [Operations and recovery](#operations-and-recovery) · [Review and completion](#review-and-completion) · [Tools and external actions](#tools-and-external-actions) · [AMD Hackintosh](#low-level--amd-hackintosh)
 
@@ -37,12 +38,13 @@ One small VM as the brain, with thin hands attached to the devices and apps you 
 
 | Repository | Language | What it covers |
 | --- | --- | --- |
+| [opencore-amd-timer-fix] | Python / C | Reproduce the AMD timer discrepancy, inspect the two-line patch and compare DEBUG logs. |
 | [amd-vega-tahoe-stability] | Python | Ryzen Vega iGPU stability on macOS Tahoe 26.x, with NootedRed benchmarks, OpenCore 1.0.8 timer analysis and a 14 GB `mmap` stress toolkit. |
 | [amd-fch-hackintosh-watchdog] | PowerShell | A one-shot AMD FCH hardware watchdog for automatic recovery into Windows during OpenCore experiments. |
 
 ---
 
-All 11 projects are open source and have a v1.0.0 release. [android-mcp-agent] is licensed under Apache-2.0 and the other 10 under MIT. Issues and pull requests welcome.
+These 12 projects are open source. [android-mcp-agent] uses Apache-2.0 and the other 11 use MIT. Issues and pull requests welcome.
 
 [agent-ops-fieldnotes]: https://github.com/kwj8677/agent-ops-fieldnotes
 [agent-memory-ledger]: https://github.com/kwj8677/agent-memory-ledger
@@ -55,3 +57,5 @@ All 11 projects are open source and have a v1.0.0 release. [android-mcp-agent] i
 [agent-sms-bridge]: https://github.com/kwj8677/agent-sms-bridge
 [amd-vega-tahoe-stability]: https://github.com/kwj8677/amd-vega-tahoe-stability
 [amd-fch-hackintosh-watchdog]: https://github.com/kwj8677/amd-fch-hackintosh-watchdog
+
+[opencore-amd-timer-fix]: https://github.com/kwj8677/opencore-amd-timer-fix
