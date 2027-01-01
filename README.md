@@ -14,7 +14,7 @@ A 2022 audio workaround led me to a 4.295× difference in OpenCore’s timer mat
 
 | Repository | Language | What it covers |
 | --- | --- | --- |
-| [agent-ops-fieldnotes] | JavaScript | 22 field notes on failures in a self-hosted multi-agent system, from diagnosis and root cause to fixes and prevention. |
+| [agent-ops-fieldnotes] | JavaScript | 23 field notes on failures in a self-hosted multi-agent system, from diagnosis and root cause to fixes and prevention. |
 | [agent-supervisor] | Python | Layered probes distinguish a running process from a ready service. Repair attempts are bounded, with atomic checkpoints for resuming work. |
 | [agent-memory-ledger] | Python | A local SQLite event ledger with DLP redaction, idempotent event IDs and FTS5 trigram search for Korean. |
 
